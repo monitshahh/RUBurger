@@ -50,7 +50,3 @@ The application source and resources were preserved from the submitted project. 
 Packaging checks verified archive integrity, XML well-formedness, TOML syntax, and byte-for-byte preservation of application source and resources. A full Android build and emulator run were not performed during this preparation. The included test files are Android Studio example tests, not a feature-level automated test suite.
 
 For a manual walkthrough, customize an item, change its quantity, add it to the current order, check totals, remove an item, place a nonempty order, and review and cancel that placed order. Confirm that an empty order cannot be placed.
-
-## Team credits
-
-This was a two-person project by **Hiya Savaliya and Monit Shah**. Original author comments are retained in the source. The project description reflects the team's implementation and does not assign individual ownership of jointly credited features.
