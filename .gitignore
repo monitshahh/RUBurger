@@ -1,0 +1,12 @@
+# Android Studio and local configuration
+*.iml
+.idea/
+local.properties
+.DS_Store
+
+# Generated Gradle and Android output
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/

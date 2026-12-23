@@ -1,0 +1,52 @@
+<resources>
+    <string name="app_name">RU Burger</string>
+    <string name="menu_title">RU Burger</string>
+    <string name="menu_subtitle">What would you like to order?</string>
+    <string name="menu_burger">Build a Burger</string>
+    <string name="menu_sandwich">Build a Sandwich</string>
+    <string name="menu_beverage">Beverages</string>
+    <string name="menu_side">Sides</string>
+    <string name="menu_current_order">Current Order</string>
+    <string name="menu_placed_orders">Placed Orders</string>
+    <string name="burger_title">Build Your Burger</string>
+    <string name="burger_bread_label">Bread</string>
+    <string name="burger_double_patty">Double patty (+$2.50 each)</string>
+    <string name="burger_addons_label">Add-ons</string>
+    <string name="addon_lettuce">Lettuce</string>
+    <string name="addon_tomatoes">Tomatoes</string>
+    <string name="addon_onions">Onions</string>
+    <string name="addon_avocado">Avocado</string>
+    <string name="addon_cheese">Cheese</string>
+    <string name="quantity_label">Quantity</string>
+    <string name="default_quantity">1</string>
+    <string name="quantity_error">Enter a whole number greater than zero.</string>
+    <string name="item_price">Price: $%1$.2f</string>
+    <string name="price_unavailable">Price: —</string>
+    <string name="add_to_order">Add to Order</string>
+    <string name="back_to_menu">Back to Menu</string>
+    <string name="burger_added">Burger added to your current order.</string>
+
+    <string-array name="burger_bread_options">
+        <item>Brioche</item>
+        <item>Wheat</item>
+        <item>Pretzel</item>
+    </string-array>
+    <string name="current_order_title">Current Order</string>
+    <string name="order_number_format">Order #%1$d</string>
+    <string name="order_empty">Your current order is empty.</string>
+    <string name="order_subtotal_format">Subtotal: $%1$.2f</string>
+    <string name="order_tax_format">Sales tax: $%1$.2f</string>
+    <string name="order_total_format">Total: $%1$.2f</string>
+    <string name="remove_selected_item">Remove Selected Item</string>
+    <string name="select_item_to_remove">Select an item to remove.</string>
+    <string name="clear_current_order">Clear Current Order</string>
+    <string name="clear_order_question">Remove all items from your current order?</string>
+    <string name="place_order">Place Order</string>
+    <string name="place_order_question">Place order #%1$d for $%2$.2f?</string>
+    <string name="order_placed_format">Order #%1$d placed successfully.</string>
+    <string name="select_order_label">Select an order</string>
+    <string name="no_placed_orders">No placed orders.</string>
+    <string name="cancel_selected_order">Cancel Selected Order</string>
+    <string name="cancel_order_question">Cancel order #%1$d?</string>
+    <string name="order_cancelled_format">Order #%1$d canceled.</string>
+</resources>

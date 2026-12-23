@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group android:translateY="-5">
+
+        <!-- Golden top bun -->
+        <path
+            android:fillColor="@color/art_yellow"
+            android:pathData="M25,49C25,25 83,25 83,49Z" />
+
+        <!-- Sesame seeds -->
+        <path
+            android:fillColor="@color/art_cream"
+            android:pathData="M36,40L41,37L43,40L38,43Z
+                              M51,34H57V37H51Z
+                              M67,38L72,41L70,44L65,41Z" />
+
+        <!-- Lettuce -->
+        <path
+            android:fillColor="@color/art_green"
+            android:pathData="M24,51H84V55
+                              Q78,61 72,55
+                              Q66,61 60,55
+                              Q54,61 48,55
+                              Q42,61 36,55
+                              Q30,61 24,55Z" />
+
+        <!-- Tomato -->
+        <path
+            android:fillColor="@color/art_red"
+            android:pathData="M27,59H81V63H27Z" />
+
+        <!-- Beef patty -->
+        <path
+            android:fillColor="@color/art_brown"
+            android:pathData="M29,65H79
+                              Q84,65 84,70
+                              Q84,75 79,75H29
+                              Q24,75 24,70
+                              Q24,65 29,65Z" />
+
+        <!-- Cheese -->
+        <path
+            android:fillColor="@color/art_yellow"
+            android:pathData="M25,64H83L70,68L59,66L48,72L36,67Z" />
+
+        <!-- Bottom bun -->
+        <path
+            android:fillColor="@color/art_yellow"
+            android:pathData="M26,77H82
+                              Q82,85 73,85H35
+                              Q26,85 26,77Z" />
+
+    </group>
+
+</vector>

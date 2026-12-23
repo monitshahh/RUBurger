@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="food_protein">Protein</string>
+    <string name="food_size">Size</string>
+    <string name="food_side_type">Side type</string>
+    <string name="food_flavor_label">Choose a flavor</string>
+    <string name="food_selected_flavor">%1$s, selected</string>
+    <string name="food_make_combo">Make a Combo</string>
+    <string name="food_added">Item added to your current order.</string>
+    <string name="food_combo_base">%1$d × %2$s</string>
+    <string name="food_combo_note">Each meal includes a small side and a medium drink. Add $2.00 per meal.</string>
+
+    <string-array name="food_breads">
+        <item>Brioche</item>
+        <item>Wheat</item>
+        <item>Pretzel</item>
+        <item>Bagel</item>
+        <item>Sourdough</item>
+    </string-array>
+
+    <string-array name="food_proteins">
+        <item>Roast beef</item>
+        <item>Salmon</item>
+        <item>Chicken</item>
+    </string-array>
+
+    <string-array name="food_sizes">
+        <item>Small</item>
+        <item>Medium</item>
+        <item>Large</item>
+    </string-array>
+
+    <string-array name="food_sides">
+        <item>Chips</item>
+        <item>Fries</item>
+        <item>Onion rings</item>
+        <item>Apple slices</item>
+    </string-array>
+
+    <string-array name="food_addon_names">
+        <item>Lettuce</item>
+        <item>Tomatoes</item>
+        <item>Onions</item>
+        <item>Avocado</item>
+        <item>Cheese</item>
+    </string-array>
+
+    <string-array name="food_flavors">
+        <item>Cola</item>
+        <item>Diet cola</item>
+        <item>Lemon lime</item>
+        <item>Root beer</item>
+        <item>Ginger ale</item>
+        <item>Orange soda</item>
+        <item>Grape soda</item>
+        <item>Lemonade</item>
+        <item>Iced tea</item>
+        <item>Green tea</item>
+        <item>Sweet tea</item>
+        <item>Apple juice</item>
+        <item>Orange juice</item>
+        <item>Cranberry juice</item>
+        <item>Water</item>
+    </string-array>
+
+    <string-array name="food_combo_drinks">
+        <item>Medium cola</item>
+        <item>Medium iced tea</item>
+        <item>Medium orange juice</item>
+    </string-array>
+
+    <string-array name="food_combo_sides">
+        <item>Small chips</item>
+        <item>Small apple slices</item>
+    </string-array>
+
+</resources>

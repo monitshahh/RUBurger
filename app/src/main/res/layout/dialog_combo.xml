@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/comboBaseText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="@string/food_combo_note" />
+
+        <ImageView
+            android:id="@+id/comboSideImage"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:importantForAccessibility="no" />
+
+        <Spinner
+            android:id="@+id/comboSideSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/food_side_type" />
+
+        <ImageView
+            android:id="@+id/comboDrinkImage"
+            android:layout_width="match_parent"
+            android:layout_height="96dp"
+            android:importantForAccessibility="no" />
+
+        <Spinner
+            android:id="@+id/comboDrinkSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:contentDescription="@string/food_flavor_label" />
+
+        <TextView
+            android:id="@+id/comboPriceText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:accessibilityLiveRegion="polite"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

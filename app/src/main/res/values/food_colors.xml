@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="food_selected">#FFD9E2</color>
+    <color name="art_red">#D93448</color>
+    <color name="art_orange">#F59626</color>
+    <color name="art_yellow">#F5CE4B</color>
+    <color name="art_green">#398A59</color>
+    <color name="art_blue">#6DBAD6</color>
+    <color name="art_purple">#8050A0</color>
+    <color name="art_brown">#805037</color>
+    <color name="art_cream">#FFF0CE</color>
+    <color name="art_gray">#97A3AE</color>
+</resources>
